@@ -15,4 +15,4 @@ Why decide between emacs or repl-balance.  Start your repl in the terminal with 
            :repl         {:extra-paths ["repl"]}
 ...
 ```
-There's more. Checkout the Emacs page.
+There's more. Checkout the [[Emacs]] page.
