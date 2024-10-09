@@ -1,8 +1,14 @@
 # :repl/commands
 
-At the command prompt you can type `:repl/help` to see a list of current commands.  These commands are somewhat akin to ipython "magic commands".  Keywords with the `:repl` namespace are interpreted as commands, not just keywords.
+# Commands
 
-You can see in the examples below how you only need basic clojure skills to extend your repl with new abilities.  No elisp, vimscript, lua, kotlin or other language needed to enhance your repl.
+repl-balance has a command system. If the line starts with a "repl" namespaced keyword then the line-reader will attempt to interpret it as a command.
+
+Type :repl/help or :repl TAB to see a list of available commands.
+
+You can add new commands by adding methods to the repl-balance.commands/command multimethod. You can add documentation for the command by adding a method to the repl-balance.commands/command-doc multimethod.
+
+You can see in the examples below how you only need basic clojure skills to extend your repl with new abilities.  No elisp, vimscript, lua, kotlin or other language needed to enhance your repl. (see: Creating your own commands below)
 
 ## Default commands
 ```
