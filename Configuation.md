@@ -27,6 +27,14 @@ following options:
                    
 ```
 
+## How do I default to vi bindings?
+
+In `~/.clojure/repl_balance.edn` put
+
+```
+{:key-map :viins}
+```
+
 #### Key binding config
 
 You can configure key bindings in the config file.
