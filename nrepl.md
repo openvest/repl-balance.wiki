@@ -15,6 +15,8 @@ To have an `nrepl server` with `repl-balance` readline goodness try this in your
 ...
 ```
 
+You can then connect to that server using standard tools like emacs `cider-connect`
+
 # nrepl Client
 
 Services have not been written for these REPLs yet!!
