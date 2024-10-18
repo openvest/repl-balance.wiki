@@ -1,5 +1,15 @@
 repl-balance is menant to be a user system but since you asked about the library (well you clicked on it anyway)
 
+
+## Quick Lay of the land
+
+You should look at `repl-balance.clojure.main` and `repl-balance.core`
+to give you top level usage information.
+
+The core of the functionality is in
+`repl-balance.clojure.line-reader` everything else is just support.
+
+
 ## Quick Usage
 
 These are some quick examples demonstrating how to use the repl-balance
