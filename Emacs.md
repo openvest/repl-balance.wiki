@@ -4,13 +4,14 @@ When using repl-balance there is a file with long history in `.rebel_readline_hi
 
 While working with emacs, you have have emacs load commands from that history, most often into a working clj(s) file.
 
-A complete elisp function would be more complex but a simple function to load the last command from the repl-balance history file into emacs would be something like:
+A complete elisp function like this uses the projectile-project-root to find the readline history file:
 
 ```elisp
 (defun repl-balance-history ()
     (interactive)
     (with-temp-buffer
-      (insert-file-contents "../.rebel_readline_history")
+      (insert-file-contents 
+        (expand-file-name ".rebel_readline_history" (projectile-project-root)))
       (goto-char (point-max))
       (forward-line -1)
       (setq hist (replace-regexp-in-string
@@ -22,5 +23,3 @@ A complete elisp function would be more complex but a simple function to load th
     (insert hist))
 ```
 From within emacs, eval the above in your *scratch* buffer and then just `Alt-x repl-balance-history` and you've got the last file.
-
-Note that if it doesn't work, there directory of the history file is hard coded and you may need to adjust.  (any contribution of a more proper elisp would be greatly appreciated as that is not my groove)
