@@ -47,7 +47,18 @@ Example:
 :key-bindings { :emacs [["^D" "clojure-doc-at-point"]
                         ; ignore ctrl-shift right and left arrow in windows and linux
                         ["^[[1;6C" "beep"] 
-                        ["^[[1;6D" "beep"]] 
+                        ["^[[1;6D" "beep"]
+                        ; ignore shift up and down arrows
+                        ["^[[1;5A" "beep"]
+                        ["^[[1;5B" "beep"]
+                        ; ignore alt arrows
+                        ["^[[1;3A" "beep"] 
+                        ["^[[1;3B" "beep"]
+                        ["^[[1;3C" "beep"] 
+                        ["^[[1;3D" "beep"]
+                        ; ignore alt-ctrl up and down arrows
+                        ["^[[1;7A" "beep"] 
+                        ["^[[1;7B" "beep"]] 
                 :viins [["^J" "clojure-force-accept-line"]] }
 }
 ```
